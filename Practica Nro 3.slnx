@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Elementos de la solución/" />
+  <Project Path="Practica Nro 3/Practica Nro 3.vcxproj" Id="54ac5437-ded7-48b6-93fe-c9d6ce6e21d0" />
+</Solution>
